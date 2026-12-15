@@ -10,6 +10,7 @@ Local manifest files for building Android ROMs on Samsung Galaxy A9 2018 (`a9y18
 | `lineage-24.0.xml` | LineageOS 24.0 | 4.19 (`lineage-23.2`) |
 | `lineage-24.0-mainline.xml` | LineageOS 24.0 Mainline (`lineage_a9y18qlte_mainline`) | 6.18 ACK (`android17-6.18`) |
 | `pixelos-seventeen.xml` | PixelOS 17 | 4.19 (`lineage-23.2`) |
+| `crdroid-17.0.xml` | crDroid 17.0 | 4.19 (`lineage-23.2`) |
 | `axion-lineage-23.2.xml` | AxionOS (LineageOS 23.2) | 4.19 (`lineage-23.2`) |
 | `crdroid-16.0.xml` | crDroid 16.0 | 4.19 (`lineage-23.2`) |
 | `evolution-bka.xml` | Evolution X (bka) | 4.19 (`lineage-23.2`) |
