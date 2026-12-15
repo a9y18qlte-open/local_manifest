@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest>
+  <remote name="Mainline"
+          fetch="https://github.com/me-cafebabe-aosp-mainline"
+          revision="lineage-24.0" />
+
+  <remote name="Mainline-dep-LineageOS"
+          fetch="https://github.com/LineageOS"
+          revision="lineage-24.0" />
+
+  <remote name="a9-github"
+          fetch="https://github.com" />
+
+  <!-- a9y18qlte bringup repositories (a9y18qlte-open) -->
+  <project path="device/samsung/a9y18qlte" name="a9y18qlte-open/android_device_samsung_a9y18qlte" remote="a9-github" revision="ack-24.0" />
+  <project path="kernel/samsung/a9y18qlte-ack" name="a9y18qlte-open/android_kernel_samsung_a9y18qlte-ack" remote="a9-github" revision="android17-6.18" />
+  <project path="vendor/samsung/a9y18qlte" name="a9y18qlte-open/android_vendor_samsung_a9y18qlte" remote="a9-github" revision="lineage-24.0" />
+  <project path="hardware/samsung" name="LineageOS/android_hardware_samsung" remote="a9-github" revision="lineage-24.0" />
+
+  <!-- Forked mainline stack (a9y18qlte-open) -->
+  <project path="device/mainline/qcom-common" name="a9y18qlte-open/android_device_mainline_qcom-common" groups="mainline,mainline_device_qcom" remote="a9-github" revision="lineage-24.0" />
+  <project path="hardware/mainline/qcom" name="a9y18qlte-open/android_hardware_mainline_qcom" groups="mainline" remote="a9-github" revision="lineage-24.0" />
+  <project path="external/mesa" name="a9y18qlte-open/android_external_mesa" groups="mainline" remote="a9-github" revision="lineage-24.0" />
+
+  <!-- Mainline common repositories (me-cafebabe-aosp-mainline) -->
+  <project path="device/mainline/common" name="android_device_mainline_common" groups="mainline" remote="Mainline" />
+  <project path="vendor/mainline" name="android_vendor_mainline" groups="mainline" remote="Mainline" />
+  <project path="hardware/mainline/common" name="android_hardware_mainline_common" groups="mainline" remote="Mainline" />
+  <project path="external/linux-firmware-mainline" name="android_external_linux-firmware-mainline" groups="mainline" remote="Mainline" />
+  <project path="kernel/mainline/configs" name="android_kernel_mainline_configs" groups="mainline" remote="Mainline" />
+  <project path="packages/apps/DisplayModes" name="android_packages_apps_DisplayModes" groups="mainline" remote="Mainline" />
+  <project path="tools/selogger" name="android_tools_selogger" groups="mainline" remote="Mainline" />
+  <project path="hardware/sony/timekeep" name="android_hardware_sony_timekeep" groups="mainline,mainline_device_qcom" remote="Mainline" />
+
+  <!-- Graphics HALs & Mesa dependencies -->
+  <project path="external/drm_hwcomposer-upstream" name="android_external_drm_hwcomposer-upstream" groups="mainline" remote="Mainline" />
+  <project path="external/libdisplay-info-upstream" name="android_external_libdisplay-info-upstream" groups="mainline" remote="Mainline" />
+  <project path="external/minigbm-upstream" name="android_external_minigbm-upstream" groups="mainline" remote="Mainline" />
+  <project path="external/libdrm-upstream" name="android_external_libdrm-upstream" groups="mainline" remote="Mainline" />
+  <project path="prebuilts/mesa-build-dep" name="android_prebuilts_mesa-build-dep" groups="mainline" remote="Mainline" />
+
+  <!-- Hardware components dependencies -->
+  <project path="external/mainline-hw-deps/alsa-lib" name="android_external_alsa-lib" groups="mainline,mainline_external" remote="Mainline" revision="lineage-24.0" />
+  <project path="external/mainline-hw-deps/alsa-ucm-conf" name="android_external_alsa-ucm-conf" groups="mainline,mainline_external" remote="Mainline" revision="lineage-24.0" />
+  <project path="external/mainline-hw-deps/glib" name="android_external_glib" groups="mainline,mainline_external" remote="Mainline" revision="main" />
+  <project path="external/mainline-hw-deps/libqmi" name="android_external_libqmi" groups="mainline,mainline_external" remote="Mainline" revision="main" />
+  <project path="external/mainline-hw-deps/libqrtr-glib" name="android_external_libqrtr-glib" groups="mainline,mainline_external" remote="Mainline" revision="main" />
+  <project path="external/mainline-hw-deps/libssc" name="android_external_libssc" groups="mainline,mainline_external" remote="Mainline" revision="main" />
+  <project path="external/mainline-hw-deps/protobuf-c" name="android_external_protobuf-c" groups="mainline,mainline_external" remote="Mainline" revision="master" />
+  <project path="external/libqrencode" name="android_external_libqrencode" groups="mainline,mainline_external" remote="Mainline" revision="master" />
+
+  <!-- LineageOS HAL deps -->
+  <project path="external/tinyhal" name="android_external_tinyhal" groups="mainline,mainline_dep_lineageos" remote="Mainline-dep-LineageOS" />
+  <project path="hardware/intel/sensors-iio" name="android_hardware_intel_sensors-iio" groups="mainline,mainline_dep_lineageos" remote="Mainline-dep-LineageOS" />
+</manifest>
