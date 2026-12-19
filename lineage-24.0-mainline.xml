@@ -10,13 +10,13 @@
   <!-- a9y18qlte bringup repositories (a9y18qlte-open) -->
   <project path="device/samsung/a9y18qlte" name="a9y18qlte-open/android_device_samsung_a9y18qlte" remote="a9-github" revision="ack-24.0" />
   <project path="kernel/samsung/a9y18qlte-ack" name="a9y18qlte-open/android_kernel_samsung_a9y18qlte-ack" remote="a9-github" revision="android17-6.18" />
-  <project path="vendor/samsung/a9y18qlte" name="a9y18qlte-open/android_vendor_samsung_a9y18qlte" remote="a9-github" revision="lineage-24.0" />
+  <project path="vendor/samsung/a9y18qlte" name="a9y18qlte-open/android_vendor_samsung_a9y18qlte" remote="a9-github" revision="ack-24.0" />
   <project path="hardware/samsung" name="LineageOS/android_hardware_samsung" remote="a9-github" revision="lineage-24.0" />
 
   <!-- Forked mainline stack (a9y18qlte-open) -->
   <project path="device/mainline/qcom-common" name="a9y18qlte-open/android_device_mainline_qcom-common" groups="mainline,mainline_device_qcom" remote="a9-github" revision="lineage-24.0" />
   <project path="hardware/mainline/qcom" name="a9y18qlte-open/android_hardware_mainline_qcom" groups="mainline" remote="a9-github" revision="lineage-24.0" />
-  <project path="external/mesa" name="a9y18qlte-open/android_external_mesa" groups="mainline" remote="a9-github" revision="lineage-24.0" />
+  <project path="external/mesa" name="a9y18qlte-open/android_external_mesa" groups="mainline" remote="a9-github" revision="lineage-24.0-26.3.2" />
   <project path="external/drm_hwcomposer-upstream" name="a9y18qlte-open/android_external_drm_hwcomposer-upstream" groups="mainline" remote="a9-github" revision="lineage-24.0" />
 
   <!-- Mainline common repositories (me-cafebabe-aosp-mainline) -->
@@ -31,7 +31,7 @@
 
   <!-- Graphics HALs & Mesa dependencies -->
   <project path="external/libdisplay-info-upstream" name="android_external_libdisplay-info-upstream" groups="mainline" remote="Mainline" />
-  <project path="external/minigbm-upstream" name="android_external_minigbm-upstream" groups="mainline" remote="Mainline" />
+  <project path="external/minigbm-upstream" name="a9y18qlte-open/android_external_minigbm-upstream" groups="mainline" remote="a9-github" revision="lineage-24.0" />
   <project path="external/libdrm-upstream" name="android_external_libdrm-upstream" groups="mainline" remote="Mainline" />
   <project path="prebuilts/mesa-build-dep" name="android_prebuilts_mesa-build-dep" groups="mainline" remote="Mainline" />
 
